@@ -1,0 +1,14 @@
+{
+  "@id": "https://example.org/datasets/pumps",
+  "@type": "http://www.w3.org/ns/dcat#Dataset",
+  "http://purl.org/dc/terms/license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "http://purl.org/dc/terms/source": {
+    "@id": "https://example.org/catalog/pumps"
+  },
+  "http://www.w3.org/ns/odrl/2/hasPolicy": {
+    "@id": "https://example.org/policies/pumps",
+    "@type": "http://www.w3.org/ns/odrl/2/Offer"
+  }
+}
